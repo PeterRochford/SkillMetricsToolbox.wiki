@@ -1,4 +1,4 @@
-How to create a Taylor diagram with labelled data points and modified axes
+How to create a Taylor diagram with labelled data points and modified axes.
 
 A second example of how to create a Taylor diagram given one set of reference observations and multiple model predictions for the quantity.
 
