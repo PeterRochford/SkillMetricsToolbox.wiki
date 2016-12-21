@@ -1,4 +1,4 @@
-How to create a simple Taylor diagram
+How to create a simple Taylor diagram.
 
 A first example of how to create a simple Taylor diagram given one set of reference observations and multiple model predictions for the quantity. The Matlab code is kept to a minimum.
 
