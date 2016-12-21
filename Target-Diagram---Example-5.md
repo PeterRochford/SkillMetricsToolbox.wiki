@@ -1,4 +1,4 @@
-How to create a target diagram with a color bar
+How to create a target diagram with a color bar.
 
 A fifth example of how to create a target diagram given one set of reference observations and multiple model predictions for the quantity.
 
