@@ -4,4 +4,4 @@ This example shows how to calculate the required statistics and produce the targ
 
 The reference data used in this example are cell concentrations of a phytoplankton collected from cruise surveys at selected locations and time. The model predictions are from three different simulations that have been space-time interpolated to the location and time of the sample collection.
 
-[target1_example.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target1_example.png)
+![](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target1_example.png)
