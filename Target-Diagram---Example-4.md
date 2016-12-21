@@ -1,4 +1,4 @@
-How to create a target diagram with a legend plus changed marker colors and circles
+How to create a target diagram with a legend plus changed marker colors and circles.
 
 A fourth example of how to create a target diagram given one set of reference observations and multiple model predictions for the quantity.
 
