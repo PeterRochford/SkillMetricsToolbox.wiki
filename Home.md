@@ -8,11 +8,11 @@ The toolbox contains a primer on Taylor diagrams as well as an "Examples" folder
 
 ## Target Diagrams
 * [Example 1](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Target-Diagram---Example-1) ([target1.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target1.m), [target1.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target1_example.png))
-* Example 2 (target2.m)
-* Example 3 (target3.m)
-* Example 4 (target4.m)
-* Example 5 (target5.m)
-* Example 6 (target6.m)
+* [Example 2](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Target-Diagram---Example-2) ([target2.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target2.m), [target2.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target2_example.png))
+* [Example 3](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Target-Diagram---Example-3) ([target3.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target3.m), [target3.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target3_example.png))
+* [Example 4](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Target-Diagram---Example-4) ([target4.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target4.m), [target4.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target4_example.png))
+* [Example 5](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Target-Diagram---Example-5) ([target5.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target5.m), [target5.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target5_example.png))
+* [Example 6](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Target-Diagram---Example-6) ([target6.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target6.m), [target6.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target6_example.png))
 
 ## Taylor Diagrams
 * [Example 1](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Target-Diagram---Example-1) (taylor1.m)
@@ -25,4 +25,4 @@ The toolbox contains a primer on Taylor diagrams as well as an "Examples" folder
 
 ## All Statistics
 
-There is also a simple program in the Examples folder (all_stats.m) that provides examples of how to calculate the various skill metrics used or available in the toolbox. All the calculated skill metrics are written to an Excel file for easy viewing and manipulation.
+There is also a simple program in the Examples folder ([all_stats.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/all_stats.m)) that provides examples of how to calculate the various skill metrics used or available in the toolbox. All the calculated skill metrics are written to an Excel file for easy viewing and manipulation.
