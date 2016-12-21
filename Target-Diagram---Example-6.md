@@ -1,4 +1,4 @@
-How to create a target diagram with overlaid markers
+How to create a target diagram with overlaid markers.
 
 A sixth example of how to create a target diagram given one set of reference observations and multiple model predictions for the quantity.
 
