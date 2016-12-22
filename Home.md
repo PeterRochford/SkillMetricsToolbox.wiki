@@ -29,7 +29,7 @@ There is also a simple program in the Examples folder ([all_stats.m](https://git
 
 * [bias_skill](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/bias_skill.m) : Calculate the bias between two variables
 * [brier_score](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/brier_score.m) : Calculate Brier score (BS) between two variables
-* [centered_rms_dev](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/centered_rms_dev.m) : Calculate centered root-mean-square (RMS) difference between two variables E'
+* [centered_rms_dev](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/centered_rms_dev.m) : Calculate centered root-mean-square difference (CRMSD, E') between two variables
 * [check_taylor_stats](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/check_taylor_stats.m) : Checks input statistics satisfy Taylor diagram relation to <1%.
 * [rms_dev](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/rms_dev.m) : Calculate the root-mean-square deviation (RMSD) between two variables
 * [rmse](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/rmse.m) : Calculate root-mean-square-error (RMSE) difference between two variables
