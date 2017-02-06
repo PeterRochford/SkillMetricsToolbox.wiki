@@ -22,6 +22,7 @@ The toolbox contains a primer on [Taylor diagrams](https://github.com/PeterRochf
 * [Example 5](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram---Example-5) ([taylor5.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor5.m), [taylor5.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor5_example.png))
 * [Example 6](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram---Example-6) ([taylor6.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor6.m), [taylor6.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor6_example.png))
 * [Example 7](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram---Example-7) ([taylor7.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor7.m), [taylor7.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor7_example.png))
+* [Example 8](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram---Example-8) ([taylor8.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor8.m), [taylor8.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor8_example.png))
 
 ## All Statistics
 
