@@ -6,7 +6,7 @@ General Options
 ---------------
 
 .. list-table::
-   :widths: 10 10
+   :widths: 5 10
 
    * - overlay
      - 'on' / 'off' (default): Switch to overlay current statistics on target diagram. Only markers will be displayed.
@@ -15,9 +15,24 @@ Marker Options
 --------------
 
 .. list-table::
-   :widths: 10 10
+   :widths: 5 10
 
    * - MarkerDisplayed
      - 'marker' (default): Experiments are represented by individual symbols
    * - 
      - 'colorBar': Experiments are represented by a color described n a colorbar
+
+Options when MarkerDisplayed is 'marker'
+----------------------------------------
+
+.. list-table::
+   :widths: 5 10
+
+   * - markerLabel
+     - 'marker': 'Labels for markers
+   * - 
+     - 'markerLabelColor': Marker label color (Default: black)
+   * - 
+     - 'markercolor': Marker color
+   * - 
+     - 'markerLegend': 'on' / 'off' (default): Use legend for markers
