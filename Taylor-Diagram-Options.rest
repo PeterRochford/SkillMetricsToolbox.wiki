@@ -1,6 +1,7 @@
 An exhaustive list of options is available to customize the appearance of the Taylor diagram and are listed below for convenience of reference. The format for their use is "option" followed by "value". For example, to produce a Taylor diagram that also shows the observational standard deviation, the command would appear as (cf. taylor2.m)
 
-[hp, ht, axl] = taylor_diagram(sdev,crmsd,ccoef,'styleOBS','-','colOBS','r','markerobs','o','titleOBS','observation');
+[hp, ht, axl] = taylor_diagram(sdev,crmsd,ccoef,'styleOBS','-','colOBS', ...
+'r','markerobs','o','titleOBS','observation');
 
 These options can also be obtained by calling the target diagram function without arguments:
 ::
