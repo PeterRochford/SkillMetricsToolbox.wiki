@@ -23,16 +23,27 @@ Marker Options
      - 'colorBar': Experiments are represented by a color described n a colorbar
 
 Options when MarkerDisplayed is 'marker'
-----------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. list-table::
    :widths: 5 10
 
    * - markerLabel
-     - 'marker': 'Labels for markers
-   * - 
-     - 'markerLabelColor': Marker label color (Default: black)
-   * - 
-     - 'markercolor': Marker color
-   * - 
-     - 'markerLegend': 'on' / 'off' (default): Use legend for markers
+     - Labels for markers
+   * - markerLabelColor
+     - Marker label color (Default: black)
+   * - markercolor
+     - Marker color
+   * - markerLegend
+     - 'on' / 'off' (default): Use legend for markers
+
+Options when MarkerDisplayed is 'colorbar'
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. list-table::
+   :widths: 5 10
+
+   * - nonRMSDs
+     - 'on' / 'off' (default): Values in RMSDs do not correspond to total RMS Differences. (Used to make range of RMSDs values appear above color bar.
+   * - titleColorBar
+     - Title of the colorbar.
