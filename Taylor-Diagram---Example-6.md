@@ -8,4 +8,4 @@ All functions in the Skill Metrics Toolbox are designed to only work with one-di
 file in Portable Network Graphics (PNG) format.
 
 The reference data used in this example are cell concentrations of a phytoplankton collected from cruise surveys at selected locations and time. The model predictions are from three different simulations that have been space-time interpolated to the location and time of the sample collection.
-![](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor5_example.png)
+![](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor6_example.png)
