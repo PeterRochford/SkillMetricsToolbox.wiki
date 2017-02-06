@@ -6,7 +6,7 @@ General Options
 ---------------
 
 .. list-table::
-   :widths: 5 10
+   :widths: 2 10
 
    * - overlay
      - 'on' / 'off' (default): Switch to overlay current statistics on target diagram. Only markers will be displayed.
@@ -15,7 +15,7 @@ Marker Options
 --------------
 
 .. list-table::
-   :widths: 5 10
+   :widths: 2 10
 
    * - MarkerDisplayed
      - 'marker' (default): Experiments are represented by individual symbols
@@ -26,7 +26,7 @@ Options when MarkerDisplayed is 'marker'
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. list-table::
-   :widths: 5 10
+   :widths: 2 10
 
    * - markerLabel
      - Labels for markers
@@ -41,7 +41,7 @@ Options when MarkerDisplayed is 'colorbar'
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. list-table::
-   :widths: 5 10
+   :widths: 2 10
 
    * - nonRMSDs
      - 'on' / 'off' (default): Values in RMSDs do not correspond to total RMS Differences. (Used to make range of RMSDs values appear above color bar.
