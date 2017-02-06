@@ -47,3 +47,37 @@ Options when MarkerDisplayed is 'colorbar'
      - 'on' / 'off' (default): Values in RMSDs do not correspond to total RMS Differences. (Used to make range of RMSDs values appear above color bar.
    * - titleColorBar
      - Title of the colorbar.
+
+Axes Options
+------------
+
+.. list-table::
+   :widths: 2 10
+
+   * - ticks
+     - define tick positions (default is that used by axis function)
+   * - xtickLabelPos
+     - position of the tick labels along the x-axis (empty by default)
+   * - ytickLabelPos
+     - position of the tick labels along the y-axis (empty by default)
+   * - equalAxes
+     - 'on' / 'off' (default): Set axes to be equal
+   * - limitAxis
+     - Max for the Bias & uRMSD axis'on' / 'off' (default): Set axes to be equal
+
+Diagram Options
+---------------
+
+.. list-table::
+   :widths: 2 10
+
+   * - circles
+     - define the radii of circles to draw (default of (maximum RMSDs)*[.7 1], [.7 1] when normalized diagram)
+   * - circleLineSpec
+     - Circle line specification (default dashed black, '--k')
+   * - circleLineWidth
+     - Circle line width
+   * - obsUncertainty
+     - Observational Uncertainty (default of 0)
+   * - normalized
+     - 'on' / 'off' (default): normalized target diagram
