@@ -74,21 +74,72 @@ RMS Axis Options
    * - widthRMS
      - Line width of the RMS grid
    * - titleRMS
-     - 'on' / 'off' (default): Set axes to be 
+     - 'on' / 'off' (default): Show RMSD axis title 
 
-Diagram Options
+STD Axis Options
+----------------
+
+.. list-table::
+   :widths: 2 10
+
+   * - tickSTD
+     - STD values to plot gridding circles from observation point
+   * - colSTD
+     - STD grid and tick labels color. (Default: black)
+   * - showlabelsSTD
+     - 'on' / 'off' (default): Show the STD tick labels
+   * - styleSTD
+     - Linestyle of the STD grid
+   * - widthSTD
+     - Line width of the STD grid
+   * - titleSTD
+     - 'on' / 'off' (default): Show STD axis title 
+   * - limSTD
+     - Max of the STD axis (radius of the largest circle) 
+
+Correlation Axis Options
+------------------------
+
+.. list-table::
+   :widths: 2 10
+
+   * - tickCOR
+     - COR grid values
+   * - colCOR
+     - COR grid color. (Default: blue)
+   * - showlabelsCOR
+     - 'on' (default) / 'off': Show the CORRELATION tick labels
+   * - styleCOR
+     - Linestyle of the COR grid
+   * - widthCOR
+     - Line width of the COR grid
+   * - titleCOR
+     - 'on' / 'off' (default): Show CORRELATION axis title 
+   * - limSTD
+     - Max of the STD axis (radius of the largest circle) 
+
+Observation STD Options
+-----------------------
+
+.. list-table::
+   :widths: 2 10
+
+   * - colOBS
+     - Observation STD color. (Default: magenta)
+   * - markerObs
+     - Marker for observation STD point on axis. (Default: none)
+   * - styleOBS
+     - Linestyle of the observation STD circle
+   * - widthOBS
+     - Line width of the observation STD circle
+   * - titleOBS
+     - Label for observation STD point on axis 
+
+Control Options
 ---------------
 
 .. list-table::
    :widths: 2 10
 
-   * - circles
-     - define the radii of circles to draw (default of (maximum RMSDs)*[.7 1], [.7 1] when normalized diagram)
-   * - circleLineSpec
-     - Circle line specification (default dashed black, '--k')
-   * - circleLineWidth
-     - Circle line width
-   * - obsUncertainty
-     - Observational Uncertainty (default of 0)
-   * - normalized
-     - 'on' / 'off' (default): normalized target diagram
+   * - checkStats
+     - Check input statistics satisfy Taylor relationship
