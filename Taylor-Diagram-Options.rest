@@ -18,6 +18,9 @@ General Options
      - 1 or 2: Panels to display (1 for positive correlations, 2 for positive and negative correlations). Default value depends on correlations (CORs).
    * - overlay
      - 'on' / 'off' (default): Switch to overlay current statistics on Taylor diagram. Only markers will be displayed.
+   * - colormap
+     - 'on' / 'off' (default): Switch to map color shading of markers to colormap ("on")
+		or min to max range of RMSDz values ("off"). Set to same value as option "nonRMSDz".
 
 Marker Options
 --------------
@@ -44,6 +47,8 @@ Options when MarkerDisplayed is 'marker'
      - Marker color
    * - markerLegend
      - 'on' / 'off' (default): Use legend for markers
+   * - markerSize
+     - Marker size (Default: 10)
 
 Options when MarkerDisplayed is 'colorbar'
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -51,7 +56,7 @@ Options when MarkerDisplayed is 'colorbar'
 .. list-table::
    :widths: 2 10
 
-   * - nonRMSDs
+   * - nonRMSDz
      - 'on' / 'off' (default): Values in RMSDs do not correspond to total RMS Differences. (Used to make range of RMSDs values appear above color bar.
    * - titleColorBar
      - Title of the colorbar.
@@ -64,12 +69,16 @@ RMS Axis Options
 
    * - tickRMS
      - RMS values to plot gridding circles from observation point
+   * - rincRMS
+     - axis tick increment for RMS values
    * - colRMS
      - RMS grid and tick labels color. (Default: green)
    * - showlabelsRMS
      - 'on' / 'off' (default): Show the RMS tick labels
    * - tickRMSangle
      - Angle for RMS tick labels with the observation point. (Default: 135 deg.)
+   * - rmsLabelFormat
+     - String format for RMS contour labels, e.g. '0:.2f'. (Default '0', format as specified by str function.)
    * - styleRMS
      - Linestyle of the RMS grid
    * - widthRMS
@@ -85,6 +94,8 @@ STD Axis Options
 
    * - tickSTD
      - STD values to plot gridding circles from observation point
+   * - rincSTD
+     - axis tick increment for STD values
    * - colSTD
      - STD grid and tick labels color. (Default: black)
    * - showlabelsSTD
@@ -94,9 +105,7 @@ STD Axis Options
    * - widthSTD
      - Line width of the STD grid
    * - titleSTD
-     - 'on' / 'off' (default): Show STD axis title 
-   * - limSTD
-     - Max of the STD axis (radius of the largest circle) 
+     - 'on' / 'off' (default): Show STD axis title
 
 Correlation Axis Options
 ------------------------
@@ -116,8 +125,6 @@ Correlation Axis Options
      - Line width of the COR grid
    * - titleCOR
      - 'on' / 'off' (default): Show CORRELATION axis title 
-   * - limSTD
-     - Max of the STD axis (radius of the largest circle) 
 
 Observation STD Options
 -----------------------
@@ -143,4 +150,4 @@ Control Options
    :widths: 2 10
 
    * - checkStats
-     - Check input statistics satisfy Taylor relationship
+     - 'on' / 'off' (default): Check input statistics satisfy Taylor relationship
