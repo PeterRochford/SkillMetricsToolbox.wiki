@@ -15,6 +15,8 @@ General Options
 
    * - overlay
      - 'on' / 'off' (default): Switch to overlay current statistics on target diagram. Only markers will be displayed.
+   * - colormap
+     - 'on' / 'off' (default): Switch to map color shading of markers to colormap ("on") or min to max range of RMSDz values ("off"). Set to same value as option "nonRMSDz".
 
 Marker Options
 --------------
@@ -41,6 +43,8 @@ Options when MarkerDisplayed is 'marker'
      - Marker color
    * - markerLegend
      - 'on' / 'off' (default): Use legend for markers
+   * - markerSize
+     - Marker size (Default: 10)
 
 Options when MarkerDisplayed is 'colorbar'
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -48,7 +52,7 @@ Options when MarkerDisplayed is 'colorbar'
 .. list-table::
    :widths: 2 10
 
-   * - nonRMSDs
+   * - nonRMSDz
      - 'on' / 'off' (default): Values in RMSDs do not correspond to total RMS Differences. (Used to make range of RMSDs values appear above color bar.
    * - titleColorBar
      - Title of the colorbar.
@@ -76,6 +80,10 @@ Diagram Options
 .. list-table::
    :widths: 2 10
 
+   * - alpha
+     - Blending of symbol face color (0.0 transparent through 1.0 opaque)
+   * - axismax
+     - Maximum for the Bias & uRMSD axis
    * - circles
      - define the radii of circles to draw (default of (maximum RMSDs)*[.7 1], [.7 1] when normalized diagram)
    * - circleLineSpec
