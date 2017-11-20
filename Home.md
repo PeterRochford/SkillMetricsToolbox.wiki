@@ -45,6 +45,10 @@ A list of the currently available plotting options for the diagrams can be found
 * [target diagram](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Target-Diagram-Options)
 * [Taylor diagram](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram-Options)
 
+# Trouble Shooting
+
+For problems encountered using the package refer to the [FAQ](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/FAQ) page of the Wiki.
+
 # References
 
 * Jolliff, J. K., J. C. Kindle, I. Shulman, B. Penta, M. Friedrichs, R. Helber, and R. Arnone (2009), Skill assessment for coupled biological/physical models of marine systems, J. Mar. Sys., 76(1-2), 64-82, [doi:10.1016/j.jmarsys.2008.05.014](http://www.sciencedirect.com/science/article/pii/S0924796308001103)
