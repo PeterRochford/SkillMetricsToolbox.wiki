@@ -14,6 +14,7 @@ An easy tutorial is provided here in the form of a series of example scripts to 
 * [Example 4](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Target-Diagram---Example-4) ([target4.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target4.m), [target4.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target4_example.png))
 * [Example 5](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Target-Diagram---Example-5) ([target5.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target5.m), [target5.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target5_example.png))
 * [Example 6](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Target-Diagram---Example-6) ([target6.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target6.m), [target6.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target6_example.png))
+* [Example 7](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Target-Diagram---Example-7) ([target7.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target7.m), [target7.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/target7_example.png))
 
 ## Taylor Diagrams
 * [Taylor Diagram Options](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram-Options) 
@@ -25,6 +26,7 @@ An easy tutorial is provided here in the form of a series of example scripts to 
 * [Example 6](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram---Example-6) ([taylor6.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor6.m), [taylor6.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor6_example.png))
 * [Example 7](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram---Example-7) ([taylor7.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor7.m), [taylor7.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor7_example.png))
 * [Example 8](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram---Example-8) ([taylor8.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor8.m), [taylor8.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor8_example.png))
+* [Example 9](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram---Example-9) ([taylor9.m](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor9.m), [taylor9.png](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor9_example.png))
 
 ## All Statistics
 
