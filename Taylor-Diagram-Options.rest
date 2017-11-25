@@ -3,7 +3,7 @@ An exhaustive list of options is available to customize the appearance of the Ta
 [hp, ht, axl] = taylor_diagram(sdev,crmsd,ccoef,'styleOBS','-','colOBS','r', ...
 'markerobs','o','titleOBS','observation');
 
-These options can also be obtained by calling the target diagram function without arguments:
+These options can also be obtained by calling the Taylor diagram function without arguments:
 ::
 
 >> taylor_diagram
