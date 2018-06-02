@@ -20,7 +20,124 @@ set(gcf, 'DefaultLineLineWidth', 1.5);
 
 Of course, you can always choose to edit the functions in the SkillMetrics functions to tailor the diagram properties to your preferences.
 
-Q4. When I use the Skill Metrics Toolbox to plot Taylor diagrams I get the error:
+Q4. How to change the font size of the axis tick label, axis label, and legend label?
+
+A4. You can simultaneously change all of these labels by specifying the font size in the axis handle returned by the target_diagram() function:
+[hp, ht, axl] = target_diagram(…);
+FontSize = 24;
+set(axl,'FontSize',FontSize);
+
+Refer to the target4.m example program where the above commands have been commented out.
+
+For the taylor_diagram() function, similar statements are used to change the STD axis:
+[hp, ht, axl] = taylor_diagram(…);
+FontSize = 24;
+set(axl.std,’FontSize',FontSize);
+
+Refer to the taylor9.m example program where the above commands have been commented out.
+
+Q5.  How to change the font size of only the tick labels and axis labels?
+
+A5. You can change the font size of the tick labels and axis labels by specifying the font size for XAxis and YAxis  in the axis handle returned by the target_diagram() and taylor_diagram() functions.
+
+For the target diagram:
+
+[hp, ht, axl] = target_diagram(…);
+FontSize = 24;
+axl.XAxis.FontSize = FontSize;
+axl.YAxis.FontSize = FontSize;
+
+Refer to the target4.m example program where the above commands have been commented out.
+
+For the Taylor diagram, a similar approach is used for the STD tick labels and axis labels (note the “axl.std”):
+
+[hp, ht, axl] = taylor_diagram(…);
+FontSize = 24;
+axl.std.XAxis.FontSize = FontSize;
+axl.std.YAxis.FontSize = FontSize;
+
+To change the RMSD contour labels and axis label a different set of commands must be used because of the specialized nature of their display: each letter in “RMSD” is a separate text element because it must be individually rotated, and each contour label is also a separate text element.
+
+[hp, ht, axl] = taylor_diagram(…);
+FontSize = 24;
+ 
+% Change font size of RMSD contour labels
+for i = 1:length(axl.rms.tickLabel)
+    axl.rms.tickLabel(i).FontSize = FontSize;
+end
+ 
+% Change font size of only RMSD label
+for i = 1:length(axl.rms.XLabel)
+    axl.rms.XLabel(i).FontSize = FontSize;
+end
+
+Refer to the taylor9.m example program where the above commands have been commented out.
+
+Q6.  How to change the font size of only the axis labels?
+
+A6. You can change the font size of only the axis labels by specifying the font size for ‘xlabel’ and  ‘ylabel’ in the axis handle returned by the target_diagram() and taylor_diagram() functions.
+
+For the target diagram:
+
+[hp, ht, axl] = target_diagram(…);
+FontSize = 24;
+xl = get(axl,'xlabel');
+yl = get(axl,'ylabel');
+xl.FontSize = FontSize; yl.FontSize = FontSize;
+
+Refer to the target4.m example program where the above commands have been commented out.
+
+For the Taylor diagram, a similar approach is used for the STD axis labels:
+
+[hp, ht, axl] = taylor_diagram(…);
+FontSize = 24;
+xl = get(axl.std,'xlabel');
+yl = get(axl.std,'ylabel');
+xl.FontSize = FontSize; yl.FontSize = FontSize;
+
+To change the RMSD axis label a different set of commands must be used because of the specialized nature of their display: each letter in “RMSD” is a separate text element because it must be individually rotated.
+
+[hp, ht, axl] = taylor_diagram(…);
+FontSize = 24;
+for i = 1:length(axl.rms.XLabel)
+    axl.rms.XLabel(i).FontSize = FontSize;
+end
+
+To change the Correlation Coefficient axis label, the font size of each letter must be changed because it is a separate text element that is individually rotated.
+
+[hp, ht, axl] = taylor_diagram(…);
+FontSize = 24;
+for i = 1:length(axl.cor.XLabel)
+    axl.cor.XLabel(i).FontSize = FontSize;
+end
+
+Refer to the taylor9.m example program where the above commands have been commented out.
+the above commands have been commented out.
+
+Q7.  How to change the font size of only the legend?
+
+A7. You can change the font size of the legend by obtaining the legend handle of the current figure and specifying the font size.
+
+[hp, ht, axl] = target_diagram(…);
+FontSize = 24;
+hLegend = findobj(gcf, 'Type', 'Legend');
+set(hLegend,'FontSize',FontSize);
+
+Refer to the target4.m and taylor9.m example programs where the above commands have been commented out.
+
+Q8.  How to change the font size of only the marker labels?
+
+A8. You can change the font size of the marker labels by setting the Fontsize in the text handle returned by the target_diagram() and taylor_diagram() functions.
+
+[hp, ht, axl] = target_diagram(…);
+FontSize = 24;
+for i = 1:length(ht)
+    ht(i).FontSize = FontSize;
+end
+
+Refer to the target2.m and taylor3.m example programs where the above commands have been commented out.
+
+Q9. When I use the Skill Metrics Toolbox to plot Taylor diagrams I get the error:
 
 Attempt to reference field of non-structure array.
 
@@ -38,4 +155,4 @@ Error in taylor1 (line 74)
 
 Is there a fix to this problem?
 
-A4. This problem occurs with earlier Matlab releases such as R2013b. The hidden MarkerHandle graphics property does not exist or is not accessible. The setMarkerColor function has been modified to be smarter about testing for this case and to do nothing if it is encountered. The consequence is that the markers in the legend may not be consistent with those in the diagram, such as markers with empty faces in the diagram (alpha=0) but markers with filled faces in the legend (alpha=1). This updated function was made available as of 4/26/2018.
+A9. This problem occurs with earlier Matlab releases such as R2013b. The hidden MarkerHandle graphics property does not exist or is not accessible. The setMarkerColor function has been modified to be smarter about testing for this case and to do nothing if it is encountered. The consequence is that the markers in the legend may not be consistent with those in the diagram, such as markers with empty faces in the diagram (alpha=0) but markers with filled faces in the legend (alpha=1). This updated function was made available as of 4/26/2018.
