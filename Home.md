@@ -49,7 +49,7 @@ A list of the currently available plotting options for the diagrams can be found
 
 # Trouble Shooting
 
-For problems encountered using the package refer to the [FAQ](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/FAQ) page of the Wiki.
+For problems encountered using the package or explanations on how to change the font size of the diagrams, etc., refer to the [FAQ](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/FAQ) page of the Wiki.
 
 # References
 
