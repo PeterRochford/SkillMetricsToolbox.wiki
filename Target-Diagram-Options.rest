@@ -52,8 +52,8 @@ Options when MarkerDisplayed is 'colorbar'
 .. list-table::
    :widths: 2 10
 
-   * - nonRMSDz
-     - 'on' / 'off' (default): Values in RMSDs do not correspond to total RMS Differences. (Used to make range of RMSDs values appear above color bar.
+   * - CMapZData
+     - Data values to use for color mapping of markers, e.g. RMSD or BIAS. (Used to make range of values appear above color bar.)
    * - titleColorBar
      - Title of the colorbar.
 
