@@ -38,7 +38,7 @@ There is also a simple program in the Examples folder ([all_stats.m](https://git
 * [brier_score](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/brier_score.m) : Calculate Brier score (BS) between two variables
 * [centered_rms_dev](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/centered_rms_dev.m) : Calculate centered root-mean-square difference (CRMSD, E') between two variables
 * [check_taylor_stats](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/check_taylor_stats.m) : Checks input statistics satisfy Taylor diagram relation to <1%.
-* [nse](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/nse.m) : Calculate Nash-Sutcliffe efficiency between two variables
+* [nash_sutcliffe_efficiency](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/nash_sutcliffe_efficiency.m) : Calculate Nash-Sutcliffe efficiency between two variables
 * [rms_dev](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/rms_dev.m) : Calculate the root-mean-square deviation (RMSD) between two variables
 * [rmse](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/rmse.m) : Calculate root-mean-square-error (RMSE) difference between two variables
 * [skill_score_brier](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/skill_score_brier.m) : Calculate Brier skill score (BSS) between two variables
