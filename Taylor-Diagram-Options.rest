@@ -18,9 +18,12 @@ General Options
      - 1 or 2: Panels to display (1 for positive correlations, 2 for positive and negative correlations). Default value depends on correlations (CORs).
    * - overlay
      - 'on' / 'off' (default): Switch to overlay current statistics on Taylor diagram. Only markers will be displayed.
+   * - alpha
+     - Blending of symbol face color (0.0 transparent through 1.0 opaque) (Default: 1.0)
+   * - axismax
+     - Maximum for the radial contours
    * - colormap
-     - 'on' / 'off' (default): Switch to map color shading of markers to colormap ("on")
-		or min to max range of RMSDz values ("off"). Set to same value as option "nonRMSDz".
+     - 'on' / 'off' (default): Switch to map color shading of markers to colormap ('on') or min to max range of RMSDz values ('off')
 
 Marker Options
 --------------
@@ -31,7 +34,7 @@ Marker Options
    * - MarkerDisplayed
      - 'marker' (default): Experiments are represented by individual symbols
    * - 
-     - 'colorBar': Experiments are represented by a color described in a colorbar
+     - 'colorBar': Experiments are represented by a color described in a color bar
 
 Options when MarkerDisplayed is 'marker'
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -56,8 +59,8 @@ Options when MarkerDisplayed is 'colorbar'
 .. list-table::
    :widths: 2 10
 
-   * - nonRMSDz
-     - 'on' / 'off' (default): Values in RMSDs do not correspond to total RMS Differences. (Used to make range of RMSDs values appear above color bar.
+   * - CMapZData
+     - Data values to use for color mapping of markers, e.g. RMSD or BIAS. Used to make range of values appear above color bar.
    * - titleColorBar
      - Title of the colorbar.
 
