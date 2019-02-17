@@ -60,7 +60,7 @@ Options when MarkerDisplayed is 'colorbar'
    :widths: 2 10
 
    * - CMapZData
-     - Data values to use for color mapping of markers, e.g. RMSD or BIAS. Used to make range of values appear above color bar.
+     - Data values to use for color mapping of markers, e.g. RMSD or BIAS. Used to make range of values appear beside color bar.
    * - titleColorBar
      - Title of the colorbar.
 
@@ -84,10 +84,12 @@ RMS Axis Options
      - String format for RMS contour labels, e.g. '0:.2f'. (Default '0', format as specified by str function.)
    * - styleRMS
      - Linestyle of the RMS grid
+   * - titleRMS
+     - 'on' / 'off' (default): Show RMSD axis title
+   * - titleRMSDangle
+     - angle at which to display the 'RMSD' label for the RMS contours (Default: 160 degrees) 
    * - widthRMS
      - Line width of the RMS grid
-   * - titleRMS
-     - 'on' / 'off' (default): Show RMSD axis title 
 
 STD Axis Options
 ----------------
