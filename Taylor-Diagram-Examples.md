@@ -36,18 +36,18 @@ The Taylor diagrams produced by the several examples posted on this wiki are sho
 
 ![](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor9_example.png)
 
-[Taylor Diagram Example 10](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram---Example-10)
+[Taylor Diagram Example 10](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram-Example-10)
 
 ![](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor10_example.png)
 
-[Taylor Diagram Example 11](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram---Example-11)
+[Taylor Diagram Example 11](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram-Example-11)
 
 ![](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor11_example.png)
 
-[Taylor Diagram Example 12](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram---Example-12)
+[Taylor Diagram Example 12](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram-Example-12)
 
 ![](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor12_example.png)
 
-[Taylor Diagram Example 13](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram---Example-13)
+[Taylor Diagram Example 13](https://github.com/PeterRochford/SkillMetricsToolbox/wiki/Taylor-Diagram-Example-13)
 
 ![](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor13_example.png)
