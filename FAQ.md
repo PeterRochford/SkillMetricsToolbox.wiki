@@ -201,3 +201,12 @@ Error in taylor1 (line 74)
 Is there a fix to this problem?
 
 A9. This problem occurs with earlier Matlab releases such as R2013b. The hidden MarkerHandle graphics property does not exist or is not accessible. The setMarkerColor function has been modified to be smarter about testing for this case and to do nothing if it is encountered. The consequence is that the markers in the legend may not be consistent with those in the diagram, such as markers with empty faces in the diagram (alpha=0) but markers with filled faces in the legend (alpha=1). This updated function was made available as of 4/26/2018.
+
+Q10. How to control the display value of the RMS circles? My values are in the range [0 - 0.003], and on the diagram I am unable to display 0:0.1:1 instead it's 0:0:1.
+
+A10. You can control the number of significant digits displayed for the RMS contours by using the rmslabelformat option. 
+An example of its usage can be found in Taylor Diagram Example 3. For the specific problem stated in the question you would likely want to use:
+
+`[hp, ht, axl] = taylor_diagram(sdev,crmsd,ccoef,'rmslabelformat','%.3f');`
+
+Refer to Taylor Diagram Example 3 for an example of usage.
