@@ -210,3 +210,13 @@ An example of its usage can be found in Taylor Diagram Example 3. For the specif
 `[hp, ht, axl] = taylor_diagram(sdev,crmsd,ccoef,'rmslabelformat','%.3f');`
 
 Refer to Taylor Diagram Example 3 for an example of usage.
+
+Q11. The graphs generated through the Skill Metrics Toolbox show individual model RMSD values on my Taylor diagram that are different from the RMSD values calculated from my raw CSV data. Why?
+
+A11. The RMSD contours displayed on the Taylor diagram are centered RMSD. The convention for Taylor diagrams is to use the "RMSD" label rather than "CRMSD". As a consequence, many users mistakenly calculate these centered RMSD using the "rmsd" function rather than the "centered_rms_dev" in the Skill Metrics Toolbox:
+
+`rmsd = rms_dev(pred,obs); % root-mean-square deviation`
+
+`crmsd = centered_rms_dev(pred,obs); # centered-root-mean-square deviation`
+
+Make certain you are calculating centered RMSD values from your raw data when wishing to compare against the values plotted in the Taylor diagram. Note that the taylor_statistics function returns CRMSD values and not RMSD. 
