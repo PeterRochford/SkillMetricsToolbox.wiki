@@ -52,6 +52,8 @@ Options when MarkerDisplayed is 'marker'
      - 'on' / 'off' (default): Use legend for markers
    * - markerSize
      - Marker size (Default: 10)
+   * - markerSymbol
+     - Marker symbol (Default 'o')
 
 Options when MarkerDisplayed is 'colorbar'
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -84,12 +86,14 @@ RMS Axis Options
      - String format for RMS contour labels, e.g. '0:.2f'. (Default '0', format as specified by str function.)
    * - styleRMS
      - Linestyle of the RMS grid
+   * - widthRMS
+     - Line width of the RMS grid
+   * - labelRMS
+     - RMS axis label (Default: 'RMSD')
    * - titleRMS
      - 'on' / 'off' (default): Show RMSD axis title
    * - titleRMSDangle
      - angle at which to display the 'RMSD' label for the RMS contours (Default: 160 degrees) 
-   * - widthRMS
-     - Line width of the RMS grid
 
 STD Axis Options
 ----------------
