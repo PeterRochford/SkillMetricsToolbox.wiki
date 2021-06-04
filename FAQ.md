@@ -276,3 +276,11 @@ To visually illustrate, I’ve created three Taylor diagrams below using model p
     {'M9' }     828    0.67395    0.75299     1.0157    0.85124
 
 ![](https://github.com/PeterRochford/SkillMetricsToolbox/blob/master/Examples/taylor_M9.png)
+
+Q13. How to add more radial RMSD contours?
+
+A14. You can specify the RMSD contours using the tickRMS option as well as control the precision of the numeric labels using the rmsLabelFormat option:
+
+`hp, ht, axl] = taylor_diagram(sdev,crmsd,ccoef, ...`
+    `'tickRMS',0.0:20.0:40.0, ...`
+    `'rmsLabelFormat','%.1f');`
