@@ -46,7 +46,7 @@ Options when MarkerDisplayed is 'marker'
    * - markerSize
      - Marker size (Default: 10)
    * - markerSymbol
-     - Marker symbol (Default 'o')
+     - Marker symbol (Default: 'o')
 
 Options when MarkerDisplayed is 'colorbar'
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
