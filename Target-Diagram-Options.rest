@@ -45,6 +45,8 @@ Options when MarkerDisplayed is 'marker'
      - 'on' / 'off' (default): Use legend for markers
    * - markerSize
      - Marker size (Default: 10)
+   * - markerSymbol
+     - Marker symbol (Default 'o')
 
 Options when MarkerDisplayed is 'colorbar'
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
