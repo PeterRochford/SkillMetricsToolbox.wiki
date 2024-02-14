@@ -42,12 +42,12 @@ Options when MarkerDisplayed is 'marker'
 .. list-table::
    :widths: 2 10
 
+   * - markerColor
+     - Single color to use for all markers. Can be specified as a short name (e.g. "r") or an RGB triplet (e.g. [1, 0, 0]). (Default: red)
    * - markerLabel
      - Labels for markers
    * - markerLabelColor
-     - Marker label color (Default: black)
-   * - markercolor
-     - Marker color
+     - Marker label color. Can be specified as a short name (e.g. "k") or an RGB triplet (e.g. [0, 0, 0]). (Default: black)
    * - markerLegend
      - 'on' / 'off' (default): Use legend for markers
    * - markerSize
